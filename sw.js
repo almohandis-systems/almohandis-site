@@ -1,7 +1,7 @@
 /* ALMOHANDIS - SYSTEMS: offline + fast repeat visits.
    HTML: network-first (fresh content wins, cache is the offline fallback).
    Static assets: cache-first (they change only with a deploy, which bumps CACHE). */
-const CACHE = 'almo-systems-v42';
+const CACHE = 'almo-systems-v43';
 const ASSETS = [
   './',
   'index.html',
@@ -14,7 +14,11 @@ const ASSETS = [
   'assets/owner-photo.webp',
   'assets/cine/hero-cinematic.webp',
   'assets/cine/texture-silk.webp',
-  'assets/cine/cta-cinematic.webp'
+  'assets/cine/cta-cinematic.webp',
+  'assets/work/erp-card.svg',
+  'assets/work/noor-card.svg',
+  'assets/work/lynk-card.svg',
+  'assets/work/loyalty-card.svg'
 ];
 
 self.addEventListener('install', (e) => {
