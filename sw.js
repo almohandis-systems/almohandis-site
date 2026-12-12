@@ -7,7 +7,7 @@ const ASSETS = [
   'index.html',
   'styles.css?v=44',
   'pwa.js?v=44',
-  'app.js?v=44',
+  'app.js?v=45',
   'manifest.json',
   'assets/icon-192.png',
   'assets/icon-512.png',
