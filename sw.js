@@ -1,13 +1,13 @@
 /* ALMOHANDIS - SYSTEMS: offline + fast repeat visits.
    HTML: network-first (fresh content wins, cache is the offline fallback).
    Static assets: cache-first (they change only with a deploy, which bumps CACHE). */
-const CACHE = 'almo-systems-v43';
+const CACHE = 'almo-systems-v44';
 const ASSETS = [
   './',
   'index.html',
-  'styles.css',
-  'pwa.js',
-  'app.js',
+  'styles.css?v=44',
+  'pwa.js?v=44',
+  'app.js?v=44',
   'manifest.json',
   'assets/icon-192.png',
   'assets/icon-512.png',
