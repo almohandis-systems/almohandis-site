@@ -1108,7 +1108,7 @@ function renderSocial(){
   const bar=document.getElementById('socialBar');
   bar.innerHTML=Object.keys(labels).map(k=>{
     const svg='<svg viewBox="0 0 24 24" aria-hidden="true">'+socialSvg[k]+'</svg>';
-    const url=(state.social||{})[k];
+    const own=(state.social||{})[k];     const url=own||(k==='facebook'?'https://www.facebook.com/people/Almohandis-Systems/61596747905083/':'');
     if(url)return '<a class="social soc-3d" href="'+esc(url)+'" target="_blank" rel="noopener" aria-label="'+labels[k]+'" title="'+labels[k]+'">'+svg+'</a>';
     return '<button type="button" class="social soc-3d soc-empty" data-soc="'+k+'" aria-label="'+labels[k]+'" title="أضف رابط '+labels[k]+' من لوحة المالك">'+svg+'</button>';
   }).join('');
