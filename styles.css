@@ -1076,3 +1076,23 @@ body:not(.lt) nav a,body:not(.lt) nav button{color:#f4f7fc!important;background:
 body:not(.lt) .btn:not(.primary){color:#fff!important;background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,211,111,.5)!important}
 body:not(.lt) .service-card h3,body:not(.lt) .service-card strong,body:not(.lt) .service-card .hint{color:#fff!important}
 body:not(.lt) .service-card .price{color:#ffd36f!important}
+
+/* ===== v4: service-detail overlay readable in every theme (light theme included) ===== */
+#detailPage{background:radial-gradient(ellipse at 50% 0,#263b58,#080d17 65%)!important;color:#eaf1fb!important}
+#detailPage .detail-top{background:#080d17ed!important;border-bottom:1px solid #ffffff1f!important}
+#detailPage .detail-top .btn{background:#ffffff1f!important;color:#f4f8ff!important;border-color:#e8c77966!important}
+#detailPage .detail-brand{color:#e8c779!important}
+#detailPage .detail-hero h1,#detailPage .detail-lead{color:#ffffff!important;text-shadow:0 2px 10px #0009!important}
+#detailPage .detail-hero p{color:#d6e0ee!important;text-shadow:none!important}
+#detailPage .detail-price{color:#ffda83!important;text-shadow:none!important}
+#detailPage .info-panel{background:#0e1826!important;border:1px solid #ffffff26!important;box-shadow:0 14px 36px #0006!important}
+#detailPage .info-panel h3{color:#ffda83!important;text-shadow:none!important}
+#detailPage .info-panel p,#detailPage .info-panel li,#detailPage .info-panel strong,#detailPage .info-panel span{color:#e9f0f9!important;text-shadow:none!important}
+#detailPage .info-panel ol li::marker,#detailPage .info-panel ul li::marker{color:#e8c779!important}
+#detailPage .chip{background:#1b2a3d!important;border-color:#e8c77966!important;color:#f4e4c0!important}
+#detailPage .detail-cta{background:#12202fe6!important;border-color:#e8c77980!important}
+#detailPage .detail-cta strong{color:#ffffff!important}
+#detailPage .detail-cta span{color:#dbe6f5!important}
+#detailPage .detail-emblem{color:#17243a!important}
+#detailPage .detail-actions .btn{color:#314158!important;background:#ffffffd9!important;border-color:#d9e2ec!important}
+#detailPage .detail-actions .btn.primary{color:#211a0d!important;background:linear-gradient(115deg,#f0d796,#b98b43)!important;border:0!important}
