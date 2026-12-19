@@ -20,7 +20,12 @@ work:[
  {name:'CRASH OS — Interactive Restaurant Menu',desc:'An interactive restaurant menu: orders, cart, discount code, and installable as a phone app.'},
  {name:'LUSTER — Cleaning Products Store',desc:'An online store for cleaning and home-care products, with offers, bundles, and a shopping cart.'},
  {name:'Complete Restaurant Management Suite',desc:'An integrated restaurant platform: menu, orders, cashier, and reports in one place.'},
- {name:'Reaya Fayoum — Medical Discount Network',desc:'An accredited directory of Fayoum doctors, pharmacies, labs and radiology centers with discounts of up to 30%, a digital family membership card for up to 5 members with a membership code, barcode and expiry date, a savings calculator, easy booking, and a Join-as-a-provider page for medical facilities.'}
+ {name:'Reaya Fayoum — Medical Discount Network',desc:'An accredited directory of Fayoum doctors, pharmacies, labs and radiology centers with discounts of up to 30%, a digital family membership card for up to 5 members with a membership code, barcode and expiry date, a savings calculator, easy booking, and a Join-as-a-provider page for medical facilities.'},
+ {}, {}, {}, {},
+{"name":"Ayadati — Clinic Appointments & Queue","desc":"A single-clinic interactive preview: pick a sample appointment, track your number, and see reception call the next ticket. Sample data only; no real booking."},
+{"name":"Madar — POS & Restaurant Operations","desc":"A video walkthrough of checkout, receipts, and split bills, from the register through restaurant order handling. Figures and payments are simulated."},
+{"name":"Academy OS — Academy Management","desc":"An interactive preview of scheduling, attendance, and subscriptions, with admin, teacher, student, and parent views. Browser-local sample data."},
+{"name":"3D Virtual Office","desc":"Explore reception, departments, a meeting room, and a task board. A browser-based office preview, not a live multi-user workspace."}
 ],
 ui:{
   detailEyebrow:'SERVICE DETAILS',orderNow:'Order this service now',backToServices:'Back to services',
